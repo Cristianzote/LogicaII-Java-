@@ -96,7 +96,7 @@ public class docente {
                     String añosexp = JOptionPane.showInputDialog("Digite sus años de experiencia");
                     double sueldoM = Double.parseDouble(JOptionPane.showInputDialog("Digite su sueldo minimo"));
 
-                    d.add(new Docente(documentoi, nom, fn, añosexp, sueldoM));
+                    //d.add(new Docente(documentoi, nom, fn, añosexp, sueldoM));
 
                     break;
 

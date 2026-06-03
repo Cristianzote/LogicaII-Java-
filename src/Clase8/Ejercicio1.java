@@ -87,7 +87,7 @@ public class Ejercicio1 {
         for(String i: prod.keySet()){
             msg+=(i+" - "+prod.get(i)+"\n");
         }
-        JOptionPane.showMessageDialog(null, "Lista de productos: \n\n"+str);
+        JOptionPane.showMessageDialog(null, "Lista de productos: \n\n"+msg);
     }
     
     public static void EliminarProducto(String c, HashMap<String, Float> prod){

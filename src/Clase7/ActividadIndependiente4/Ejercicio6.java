@@ -1,4 +1,4 @@
-package Clase7.ActividadIndependiente4;
+/*package Clase7.ActividadIndependiente4;
 import javax.swing.*;
 
 public class Ejercicio6 {
@@ -7,3 +7,4 @@ public class Ejercicio6 {
         int[][] ar = new int[][];
     }
 }
+*/
